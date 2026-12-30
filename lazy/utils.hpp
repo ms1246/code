@@ -4,6 +4,7 @@
 #include "io.hpp"
 #include "bool_utils.hpp"
 #include "types.hpp"
+
 /**
  * @brief Swap two values.
  * @tparam T Value type.
@@ -17,5 +18,7 @@ void swap(T &a, T &b)
     a = b;
     b = temp;
 };
+
+#define LOG(x) std::cout<< x << std::endl
 
 #endif

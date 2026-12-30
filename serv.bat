@@ -1,0 +1,1 @@
+flask --app serv run --debug

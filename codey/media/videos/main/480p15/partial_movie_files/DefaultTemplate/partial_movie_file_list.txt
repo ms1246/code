@@ -1,0 +1,5 @@
+# This file records the segment order used by Manim.
+file 'file:D:/code/codey/media/videos/main/480p15/partial_movie_files/DefaultTemplate/fd708249eaa8f5bbcf72f140d4e5f36273297e61ad6d14d0fa01174fe6bac6a4.mp4'
+file 'file:D:/code/codey/media/videos/main/480p15/partial_movie_files/DefaultTemplate/0092f7346da6aa544a0e0daaae290395d0791cd61814fc7e10e352bcc4cb3ee6.mp4'
+file 'file:D:/code/codey/media/videos/main/480p15/partial_movie_files/DefaultTemplate/31fff38e909afc11d8655c27446e6cc736878fe42df8395ec03fc90d71c98031.mp4'
+file 'file:D:/code/codey/media/videos/main/480p15/partial_movie_files/DefaultTemplate/ebfcc13dcbda9b7140e7d297f5bddd481e0f93246ad167eb7b8c4bec68f88cea.mp4'
