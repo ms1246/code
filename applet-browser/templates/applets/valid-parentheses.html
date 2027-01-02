@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+Valid Parentheses
+{% endblock title %}
+
+
+{% block content %}
+<p>
+<h3> Valid Parentheses
+</h3>
+<form action="." method="post">
+    <input type="text" name="input" id="id_input">
+    <button type="submit">Submit</button>
+</form>
+
+<code>
+    {% if result is not none %}
+        {{ result }}
+    {% endif %}
+</code>
+
+
+</p>
+{% endblock content %}

@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+Spam Predictor
+{% endblock title %}
+
+
+{% block content %}
+<p>
+<h3>Spam Predictor</h3>
+<form action="{{ predict_url }}" method="post" id="spam-form">
+    <textarea name="text" id=""></textarea>
+    <br>
+    <button type="submit">Submit</button>
+</form>
+
+<code>
+    {% if result is not none %}
+    {{ result }}
+    {% endif %}
+</code>
+
+<h4>Metrics</h4>
+<pre>
+        {{ metrics }}
+</pre>
+</p>
+
+<script>
+    const form = document.getElementById('spam-form');
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const formData = new FormData(form);
+        const response = await fetch(form.action, {
+            method: form.method,
+            body: formData
+        });
+        const result = await response.text();
+        document.querySelector('code').innerHTML = result;
+    });
+</script>
+
+{% endblock content %}
